@@ -38,7 +38,7 @@ The app does use third-party services that may collect information used to ident
 *   **Firebase Cloud Firestore, Cloud Storage and App Check:** load the list of my other apps (names, descriptions and icons). App Check uses Google Play Integrity to check that these requests come from a genuine copy of the app.
 *   **Firebase Remote Config and A/B Testing:** use a Firebase installation ID to load app settings (for example, how ads are laid out) and to compare different versions of those settings across groups of users.
 *   **ML Kit (Google):** the document scanner and text recognition run on your device and do not send your images or text to Google. ML Kit may contact Google servers to download or update its components, and it sends Google metrics about the performance and use of its APIs (such as device and app information, API configuration, event types and error codes). See the [ML Kit terms and privacy information](https://developers.google.com/ml-kit/terms).
-*   **Google Play Age Signals:** the app asks Google Play whether your Google account is supervised (for example, a child's account managed by a parent). If it is, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not store this information or send it anywhere else.
+*   **Google Play Age Signals:** in regions where the law requires app stores to share a user's age range (for example Texas, and California and Brazil from January 2027), the app asks Google Play for your age range when it starts. If you are under 18, the app asks AdMob to treat its ad requests as directed to children and to show only ads suitable for all ages. The app does not ask in other regions, and it does not store your age range or send it anywhere else.
 
 Link to the privacy policy of third-party service providers used by the app
 
@@ -84,7 +84,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2026-11-30
+This policy is effective as of 2026-12-03
 
 **Contact Us**
 
